@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link as="image" fetchpriority="high" href="assets/img/ambulancia-medical-marc.webp" rel="preload"/>
+<link as="image" fetchpriority="high" href="assets/img/poster-traslados.webp" rel="preload"/>
 <link href="assets/css/site.css" rel="stylesheet"/>
 <meta content="website" property="og:type"/>
 <meta content="es_MX" property="og:locale"/>
@@ -94,7 +94,9 @@
         "Traslados foráneos desde CDMX",
         "Atención prehospitalaria",
         "Cobertura médica para eventos",
-        "Enfermeras cuidadoras y acompañamiento hospitalario"
+        "Enfermería a domicilio y acompañamiento hospitalario",
+        "Consultas médicas a domicilio",
+        "Capacitación y constancias DC-3"
       ],
       "provider": {
         "@id": "https://ambulanciasmedicalmarc.lat/#organization"
@@ -208,6 +210,7 @@
 <a href="#zonas"><svg aria-hidden="true"><use href="#i-map"></use></svg><span>Cobertura</span></a>
 <a href="#nosotros"><svg aria-hidden="true"><use href="#i-shield"></use></svg><span>Nosotros</span></a>
 <a href="#galeria"><svg aria-hidden="true"><use href="#i-image"></use></svg><span>Galería</span></a>
+<a href="#nuevos-servicios"><svg aria-hidden="true"><use href="#i-heart"></use></svg><span>Más servicios</span></a>
 <a href="#preguntas"><svg aria-hidden="true"><use href="#i-chat"></use></svg><span>Preguntas</span></a>
 <a class="nav-mobile-contact" href="#cotizar"><svg aria-hidden="true"><use href="#i-calendar"></use></svg><span>Cotizar</span></a>
 </nav>
@@ -239,7 +242,7 @@
 <div class="hero-visual">
 <span class="hero-beacon" aria-hidden="true"><i></i><i></i></span>
 <div class="hero-image-frame">
-<img alt="Ambulancia de Medical Marc rotulada y equipo médico junto a una camilla de traslado" fetchpriority="high" height="1672" src="assets/img/ambulancia-medical-marc.webp" width="941"/>
+<img alt="Campaña de traslados médicos Medical Marc" fetchpriority="high" height="1215" src="assets/img/poster-traslados.webp" width="1100"/>
 <div class="hero-image-gradient"></div>
 <div class="hero-image-caption"><span class="caption-mark"><svg aria-hidden="true"><use href="#i-shield"></use></svg></span><span><b>MEDICAL MARC</b><small>Tu vida, nuestra prioridad en cada paso.</small></span></div>
 </div>
@@ -276,9 +279,9 @@
 <div class="service-feature-image"><img alt="Imagen promocional Medical Marc de atención prehospitalaria y servicios complementarios" height="1318" loading="lazy" src="assets/img/poster-prehospitalaria.webp" width="1193"/></div>
 <div class="service-feature-copy"><span class="service-tag">03 · ATENCIÓN</span><h3>Atención prehospitalaria</h3><p>Comparte el escenario, ubicación y tipo de apoyo que buscas para revisar la opción de atención y los recursos disponibles.</p><a class="text-link" data-prefill-service="Atención prehospitalaria" href="#cotizar">Consultar servicio <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
 </article>
-<article class="service-feature service-feature-nursing">
+<article class="service-feature service-feature-nursing" id="enfermeria">
 <div class="service-feature-image"><img alt="Campaña Medical Marc de enfermeras cuidadoras y acompañamiento hospitalario" height="1402" loading="lazy" src="assets/img/poster-enfermeras.webp" width="1122"/></div>
-<div class="service-feature-copy"><span class="service-tag">04 · CUIDADOS</span><h3>Enfermeras cuidadoras</h3><p>Solicita información sobre cuidados a domicilio, acompañamiento hospitalario y apoyo de enfermería. El alcance y la disponibilidad se confirman según cada solicitud.</p><a class="text-link" data-prefill-service="Enfermeras cuidadoras" href="#cotizar">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+<div class="service-feature-copy"><span class="service-tag">04 · CUIDADOS</span><h3>Enfermería a domicilio</h3><p>Solicita información sobre cuidados a domicilio, acompañamiento hospitalario y apoyo de enfermería. El alcance y la disponibilidad se confirman según cada solicitud.</p><a class="text-link" data-prefill-service="Enfermería a domicilio" href="#cotizar">Solicitar información <svg aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
 </article>
 </div>
 <div class="service-mini-grid">
@@ -289,6 +292,13 @@
 <div class="emergency-strip"><span class="emergency-strip-icon">!</span><p><b>Medical Marc no sustituye a los servicios públicos de emergencia.</b> Si existe peligro inmediato para la vida, llama al <a href="tel:911">911</a>. Para traslados privados y cotizaciones, comunícate con nuestro equipo.</p></div>
 </div>
 </section>
+<section class="section extra-services" id="nuevos-servicios"><div class="container">
+<div class="section-heading"><div><span class="section-kicker">MEDICAL MARC / MÁS SERVICIOS</span><h2>Capacitación y <em>atención a domicilio.</em></h2></div><p>Conoce nuestras opciones complementarias y solicita información directamente con nuestro equipo.</p></div>
+<div class="extra-grid">
+<article class="extra-card"><span class="extra-icon"><svg aria-hidden="true"><use href="#i-shield"></use></svg></span><span class="extra-tag">CAPACITACIÓN</span><h3>Capacitación y constancias DC-3</h3><p>Consulta nuestros cursos, requisitos y documentación relacionada con el formato DC-3. Confirma directamente el alcance y las acreditaciones aplicables.</p><button class="btn btn-primary" type="button" data-whatsapp-open data-wa-message="Hola, Medical Marc. Quiero información sobre capacitación y DC-3.">Solicitar información</button></article>
+<article class="extra-card"><span class="extra-icon"><svg aria-hidden="true"><use href="#i-heart"></use></svg></span><span class="extra-tag">ATENCIÓN MÉDICA</span><h3>Consultas médicas a domicilio</h3><img class="medical-new-photo" src="assets/img/poster-doctor.webp" alt="Profesional de Medical Marc" loading="lazy"><p>Trabajamos con los mejores doctores privados y ofrecemos consultas médicas a domicilio. Solicita una consulta médica en tu hogar. Confirma zona de cobertura, horarios, disponibilidad y costo con nuestro equipo.</p><button class="btn btn-primary" type="button" data-whatsapp-open data-wa-message="Hola, Medical Marc. Quiero solicitar una consulta médica a domicilio.">Solicitar consulta</button></article>
+<article class="extra-card extra-soon"><span class="extra-icon"><svg aria-hidden="true"><use href="#i-calendar"></use></svg></span><span class="extra-tag">PRÓXIMAMENTE</span><h3>Certificados de defunción</h3><p>Servicio en preparación. Sujeto a los requisitos legales y a la intervención de personal médico autorizado. Todavía no disponible.</p><button class="btn btn-outline-dark" type="button" data-whatsapp-open data-wa-message="Hola, Medical Marc. Quiero información sobre la futura disponibilidad del servicio de certificados de defunción.">Consultar novedades</button></article>
+</div></div></section>
 <section class="foraneos-section" id="foraneos">
 <div class="container foraneos-grid">
 <div class="foraneos-copy">
@@ -347,7 +357,7 @@
 <section class="process-section" id="nosotros">
 <div class="container process-grid">
 <div class="process-photo-wrap">
-<img alt="Unidad Medical Marc rotulada en exterior junto al equipo de traslado" height="1672" loading="lazy" src="assets/img/ambulancia-medical-marc.webp" width="941"/>
+<img alt="Campaña Medical Marc de enfermeras cuidadoras y atención a domicilio" height="1402" loading="lazy" src="assets/img/poster-enfermeras.webp" width="1122"/>
 <div class="process-photo-stamp"><img class="process-brand-lockup" alt="Logotipo oficial de Medical Marc" height="260" loading="lazy" src="assets/img/logo-medical-marc.webp" width="940"/></div>
 </div>
 <div class="process-copy">
@@ -367,11 +377,13 @@
 <div class="container">
 <div class="section-heading"><div><span class="section-kicker">05 / GALERÍA MEDICAL MARC</span><h2>Conoce nuestra <em>identidad y servicios.</em></h2></div><p>Imágenes oficiales compartidas para presentar la unidad, los traslados, la cobertura de eventos y la atención prehospitalaria de Medical Marc.</p></div>
 <div class="gallery-grid">
-<button class="gallery-card gallery-card-main" type="button" data-gallery-open data-gallery-src="assets/img/ambulancia-medical-marc.webp" data-gallery-alt="Ambulancia Medical Marc rotulada y equipo médico junto a una camilla de traslado"><img src="assets/img/ambulancia-medical-marc.webp" alt="Ambulancia Medical Marc rotulada y equipo médico junto a una camilla de traslado" loading="lazy" width="941" height="1672"><span class="gallery-caption"><b>Unidad Medical Marc</b><small>Ambulancia y equipo de traslado</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
 <button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-traslados.webp" data-gallery-alt="Imagen promocional de traslados programados y de urgencia de Medical Marc"><img src="assets/img/poster-traslados.webp" alt="Imagen promocional de traslados programados y de urgencia de Medical Marc" loading="lazy" width="1193" height="1318"><span class="gallery-caption"><b>Traslados programados</b><small>Servicios de ambulancia privada</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
 <button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-eventos.webp" data-gallery-alt="Imagen promocional de cobertura médica en eventos de Medical Marc"><img src="assets/img/poster-eventos.webp" alt="Imagen promocional de cobertura médica en eventos de Medical Marc" loading="lazy" width="1193" height="1318"><span class="gallery-caption"><b>Cobertura de eventos</b><small>Atención médica en sitio</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
 <button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-prehospitalaria.webp" data-gallery-alt="Imagen promocional de atención prehospitalaria y servicios complementarios de Medical Marc"><img src="assets/img/poster-prehospitalaria.webp" alt="Imagen promocional de atención prehospitalaria y servicios complementarios de Medical Marc" loading="lazy" width="1193" height="1318"><span class="gallery-caption"><b>Atención prehospitalaria</b><small>Servicios complementarios</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
-<button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-enfermeras.webp" data-gallery-alt="Cartel de enfermeras cuidadoras de Medical Marc"><img src="assets/img/poster-enfermeras.webp" alt="Enfermeras cuidadoras, cuidados a domicilio y acompañamiento hospitalario de Medical Marc" loading="lazy" width="1122" height="1402"><span class="gallery-caption"><b>Enfermeras cuidadoras</b><small>Cuidados y acompañamiento</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
+<button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-enfermeras.webp" data-gallery-alt="Cartel de enfermeras cuidadoras de Medical Marc"><img src="assets/img/poster-enfermeras.webp" alt="Enfermeras cuidadoras, cuidados a domicilio y acompañamiento hospitalario de Medical Marc" loading="lazy" width="1122" height="1402"><span class="gallery-caption"><b>Enfermería a domicilio</b><small>Cuidados y acompañamiento</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
+<button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-cuidadoras-original.webp" data-gallery-alt="Enfermeras cuidadoras"><img src="assets/img/poster-cuidadoras-original.webp" alt="Enfermeras cuidadoras" loading="lazy"><span class="gallery-caption"><b>Enfermeras cuidadoras</b><small>Cuidados y acompañamiento hospitalario</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
+<button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-doctor.webp" data-gallery-alt="Equipo médico Medical Marc"><img src="assets/img/poster-doctor.webp" alt="Equipo médico Medical Marc" loading="lazy"><span class="gallery-caption"><b>Equipo médico Medical Marc</b><small>Consultas a domicilio</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
+<button class="gallery-card" type="button" data-gallery-open data-gallery-src="assets/img/poster-atencion-24.webp" data-gallery-alt="Atención médica 24/7"><img src="assets/img/poster-atencion-24.webp" alt="Atención médica 24/7" loading="lazy"><span class="gallery-caption"><b>Atención médica 24/7</b><small>Conoce nuestro equipo</small></span><span class="gallery-expand"><svg aria-hidden="true"><use href="#i-image"></use></svg></span></button>
 </div></div></section>
 
 <section class="section quote-section" id="cotizar">
@@ -402,7 +414,9 @@
 <option>Traslado foráneo desde CDMX</option>
 <option>Atención prehospitalaria</option>
 <option>Cobertura médica para eventos</option>
-<option>Enfermeras cuidadoras</option>
+<option>Enfermería a domicilio</option>
+<option>Capacitación y constancias DC-3</option>
+<option>Consultas médicas a domicilio</option>
 <option>Traslado con equipo especializado</option>
 <option>Capacitación en primeros auxilios</option>
 <option>Otro / necesito orientación</option>
@@ -461,7 +475,7 @@
 <a class="brand brand-footer" href="index.html"><img class="brand-lockup" src="assets/img/logo-medical-marc.webp" width="940" height="260" alt="Logotipo oficial de Medical Marc" decoding="async"/></a>
 <p>Ambulancias particulares, traslados hospitalarios y cotización de traslados foráneos desde Ciudad de México.</p>
 </div>
-<div class="footer-col"><b>Explora</b><a href="#servicios">Servicios</a><a href="#foraneos">Traslados foráneos</a><a href="#zonas">Cobertura</a><a href="#nosotros">Cómo trabajamos</a><a href="#galeria">Galería</a></div>
+<div class="footer-col"><b>Explora</b><a href="#servicios">Servicios</a><a href="#foraneos">Traslados foráneos</a><a href="#zonas">Cobertura</a><a href="#nosotros">Cómo trabajamos</a><a href="#galeria">Galería</a><a href="#nuevos-servicios">Más servicios</a></div>
 <div class="footer-col"><b>Información</b><a href="ambulancias-particulares-cdmx.html">Ambulancias CDMX</a><a href="ambulancias-estado-de-mexico.html">Ambulancias Edomex</a><a href="traslados-foraneos-desde-cdmx.html">Traslados foráneos</a><a href="cobertura-medica-eventos.html">Cobertura de eventos</a><a href="aviso-de-privacidad.html">Aviso de privacidad</a></div>
 <div class="footer-col footer-contact"><b>Contacto</b><a data-call="" href="tel:+525652187978"><svg aria-hidden="true"><use href="#i-phone"></use></svg> 56 5218 7978</a><button data-wa-message="Hola, Medical Marc. Quiero información sobre sus servicios." data-whatsapp-open="" type="button"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg> Elegir WhatsApp</button><span>CDMX · Estado de México · Foráneos desde CDMX</span></div>
 </div>

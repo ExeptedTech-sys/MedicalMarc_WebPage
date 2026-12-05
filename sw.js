@@ -1,4 +1,4 @@
-const CACHE_NAME = "medical-marc-shell-v3";
+const CACHE_NAME = "medical-marc-shell-v5";
 const SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,8 @@ const SHELL = [
   "./assets/img/icon-192.png",
   "./assets/img/logo-medical-marc.webp",
   "./assets/img/emblema-medical-marc.webp",
-  "./assets/img/poster-enfermeras.webp"
+  "./assets/img/poster-enfermeras.webp",
+  "./assets/img/poster-traslados.webp"
 ];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
