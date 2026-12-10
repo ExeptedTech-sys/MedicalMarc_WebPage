@@ -28,81 +28,38 @@
     motionTargets.forEach(element => revealObserver.observe(element));
   }
 
-  // Attribution: preserves campaign parameters only for the current browser session.
-  const attributionKeys = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid"];
   const params = new URLSearchParams(location.search);
-  const attribution = {};
-  attributionKeys.forEach(key => {
-    const value = params.get(key);
-    if (value) attribution[key] = value.slice(0, 180);
-  });
-  try {
-    if (Object.keys(attribution).length) {
-      sessionStorage.setItem("medical_marc_attribution", JSON.stringify({
-        ...attribution,
-        landing_page: location.pathname,
-        captured_at: new Date().toISOString()
-      }));
-    }
-  } catch (_) {}
-  let savedAttribution = {};
-  try { savedAttribution = JSON.parse(sessionStorage.getItem("medical_marc_attribution") || "{}"); } catch (_) {}
 
-  // Consent-gated Google Ads tag. No advertising script is loaded without consent.
-  const adsId = String(config.googleAdsId || "").trim();
-  const conversions = config.googleAdsConversions || {};
-  function loadGoogleAds() {
-    if (!/^AW-\d+$/.test(adsId) || window.__medicalMarcAdsLoaded) return;
-    window.__medicalMarcAdsLoaded = true;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
-    window.gtag("js", new Date());
-    window.gtag("config", adsId);
-    const script = document.createElement("script");
-    script.async = true;
-    script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(adsId);
-    document.head.appendChild(script);
-  }
+  // Google Tag Manager: only contact-intent events, never patient/form data.
   function trackLead(action) {
-    if (typeof window.gtag !== "function") return;
-    window.gtag("event", action, {
-      event_category: "contact",
-      event_label: "Medical Marc",
-      campaign: savedAttribution.utm_campaign || "(direct)",
-      page_path: location.pathname
-    });
-    let key = "";
-    if (action.startsWith("call")) key = "call";
-    else if (action.includes("quote")) key = "quote";
-    else if (action.includes("whatsapp")) key = "whatsapp";
-    const label = key ? String(conversions[key] || "").trim() : "";
-    if (/^AW-\d+\/[A-Za-z0-9_-]+$/.test(label)) {
-      window.gtag("event", "conversion", { send_to: label });
-    }
+    if (!window.__medicalMarcGtmLoaded || !["call_click", "whatsapp_click", "quote_whatsapp_open"].includes(action)) return;
+    window.dataLayer.push({event: action});
   }
   const consentBanner = $("#consent-banner");
   const consentKey = "medical_marc_ads_consent";
-  function showConsentBanner() {
-    if (consentBanner && /^AW-\d+$/.test(adsId)) {
-      let consent = "";
-      try { consent = localStorage.getItem(consentKey) || ""; } catch (_) {}
-      if (consent === "granted") loadGoogleAds();
-      else if (!consent) consentBanner.hidden = false;
-    }
-  }
+  let consent = "";
+  try { consent = localStorage.getItem(consentKey) || ""; } catch (_) {}
+  if (consent === "granted") window.medicalMarcLoadGTM?.();
+  else if (consent !== "denied" && consentBanner) consentBanner.hidden = false;
   function setConsent(value) {
     try { localStorage.setItem(consentKey, value); } catch (_) {}
     if (consentBanner) consentBanner.hidden = true;
-    if (value === "granted") loadGoogleAds();
+    if (value === "granted") window.medicalMarcLoadGTM?.();
   }
   $("#consent-accept")?.addEventListener("click", () => setConsent("granted"));
   $("#consent-reject")?.addEventListener("click", () => setConsent("denied"));
-  showConsentBanner();
-
-  // Telephone links: the main line is a direct call action on mobile devices.
-  $$("[data-call]").forEach(link => {
-    link.href = "tel:" + phone;
-    link.addEventListener("click", () => trackLead("call_click"));
+  $("#consent-reset")?.addEventListener("click", () => {
+    try { localStorage.removeItem(consentKey); } catch (_) {}
+    if (window.__medicalMarcGtmLoaded) {
+      window.gtag("consent", "update", {ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied"});
+    }
+    location.reload();
+  });
+  // Keep direct telephone links working even without measurement.
+  $$("[data-call]").forEach(link => { link.href = "tel:" + phone; });
+  document.addEventListener("click", event => {
+    const link = event.target.closest?.('a[href^="tel:"]');
+    if (link && link.getAttribute("href").replace(/[^+0-9]/g, "") === phone) trackLead("call_click");
   });
 
   // Accessible menu behavior for small screens.
@@ -457,9 +414,6 @@
     addAssistantMessage(value, "user");
     const response = classifyQuestion(value);
     addAssistantMessage(response.answer, "bot", response);
-    if (typeof window.gtag === "function") {
-      window.gtag("event", "assistant_question", {event_category:"engagement",topic:response.topic});
-    }
   }
   assistantForm?.addEventListener("submit", event => {
     event.preventDefault();
@@ -485,7 +439,7 @@
   if (year) year.textContent = new Date().getFullYear();
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("sw.js").catch(() => {});
+      navigator.serviceWorker.getRegistration().then(reg => { if (reg && reg.scope === new URL("./", location.href).href) return reg.update(); }).catch(() => {});
     }, {once:true});
   }
 })();

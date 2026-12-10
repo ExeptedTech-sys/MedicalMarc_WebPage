@@ -1,132 +1,60 @@
-# SEO local y Google Ads — Medical Marc
+# Medical Marc — publicar y captar llamadas | 9 diciembre 2026
 
-## Objetivo comercial
+## 1. Publicación
+Extrae el ZIP. En GitHub abre el repositorio de Medical Marc, copia/reemplaza todo el contenido de la raíz, incluyendo assets/ con sus subcarpetas, CNAME y sw.js. No subas el ZIP sin extraer. En Settings > Pages verifica la rama publicada y la carpeta / (root). Conserva el dominio ambulanciasmedicalmarc.lat y HTTPS. Prueba la página y la nueva URL /ambulancias-urgentes.html desde un móvil real.
 
-Atraer solicitudes reales de:
-1. Ambulancias particulares y traslados hospitalarios en Ciudad de México.
-2. Traslados entre CDMX y municipios del Estado de México.
-3. Traslados foráneos en ambulancia con origen en CDMX.
-4. Cobertura médica para eventos públicos y privados.
+Número principal conservado de la web: +52 56 5218 7978. WhatsApp secundario conservado: +52 55 1694 1187. La fotografía de la ambulancia muestra otro número; confirma que está autorizado o reemplaza la foto antes de publicar. Confirma permisos de uso de fotografías y video, incluyendo consentimiento de pacientes identificables y licencia musical. Completa el aviso de privacidad con razón social, domicilio, contacto, procedimiento ARCO y fecha reales antes de captar datos. No se ha supuesto que hay atención 24 horas ni disponibilidad garantizada.
 
-La conversión principal del sitio es una llamada directa o una solicitud de cotización por WhatsApp. El visitante elige uno de los dos números y debe pulsar Enviar en WhatsApp.
+## 2. Google Ads: campaña de búsqueda para llamadas
+- Objetivo: clientes potenciales; tipo Búsqueda. Anuncios adaptables de búsqueda con recurso de llamada (las nuevas campañas ya no deben usar anuncios de solo llamada).
+- URL final: https://ambulanciasmedicalmarc.lat/ambulancias-urgentes.html
+- Recurso de llamada: +52 56 5218 7978. Activar informes de llamadas si están disponibles y mostrarlo exclusivamente en horarios con personal que contesta.
+- Ubicaciones: Ciudad de México y municipios realmente atendidos del Estado de México; opción de presencia (personas que están o suelen estar en las ubicaciones objetivo), no interés solamente. Idioma español. Desactivar Display y, inicialmente, socios de búsqueda para controlar gasto.
+- Presupuesto orientativo si se dispone de $500 MXN al día: $400 a urgentes y $100 a traslados/cotizaciones. Si el presupuesto es total y no diario, ajustarlo antes de lanzar. No es una previsión de llamadas ni una autorización de gasto.
+- Optimización inicial: maximizar conversiones cuando la medición de llamadas esté configurada correctamente; si aún no se puede medir, considerar maximizar clics con límite de CPC y revisar términos diariamente. No fijar CPA objetivo sin datos.
+- Conversión principal: llamadas desde anuncios (duración orientativa 30 segundos, ajustar a la realidad). Si la cuenta permite número de desvío, medir llamadas reales desde el sitio mediante la configuración oficial adicional. Clics en teléfono, apertura de WhatsApp y preparación de cotización son microconversiones secundarias, NO llamadas atendidas ni ventas confirmadas. Evitar contabilizar dos veces una llamada.
 
-## Páginas y grupos de búsqueda
+### Grupo Urgencias (concordancia exacta y de frase)
+[ambulancia cerca de mi], "ambulancias cerca de mi", [ambulancia privada], "ambulancias privadas", "ambulancias particulares", "ambulancia urgente", "ambulancia rápida", "ambulancia privada cdmx", "ambulancia estado de mexico", "ambulancia de urgencia".
 
-| Página | Intención de búsqueda | Términos que conviene trabajar |
-|---|---|---|
-| `index.html` | Servicio general | ambulancias particulares, ambulancia privada, Medical Marc |
-| `ambulancias-particulares-cdmx.html` | Servicio local CDMX | ambulancias particulares CDMX, ambulancia privada CDMX, ambulancia para traslado hospitalario CDMX |
-| `ambulancias-estado-de-mexico.html` | Servicio local Edomex | ambulancias particulares Estado de México, ambulancia privada Naucalpan, ambulancia Tlalnepantla |
-| `traslados-foraneos-desde-cdmx.html` | Traslado de larga distancia | traslado foráneo en ambulancia desde CDMX, ambulancia para traslado a otro estado |
-| `traslados-hospitalarios.html` | Traslado hospitalario | traslado de hospital a domicilio en ambulancia, ambulancia para alta hospitalaria |
-| `cobertura-medica-eventos.html` | Evento | cobertura médica para eventos CDMX, ambulancia para eventos, servicio prehospitalario para eventos |
+### Grupo Traslados / cotizaciones
+"traslado en ambulancia", "ambulancia para traslado", "cotizar ambulancia", "precio ambulancia privada", "traslado hospitalario", "ambulancia de hospital a domicilio". URL final: https://ambulanciasmedicalmarc.lat/traslados-hospitalarios.html o https://ambulanciasmedicalmarc.lat/#cotizar.
 
-Las frases son objetivos de contenido, no volúmenes de búsqueda ni promesas de tráfico.
+### Negativas iniciales (revisar términos reales)
+"empleo", "vacantes", "sueldo", "curso", "juguete", "dibujo", "venta de ambulancias", "ambulancia usada", "gratis", "cruz roja teléfono", [911]. No bloquear precio o cotización. No usar listas de remarketing ni segmentación por diagnósticos o condiciones médicas.
 
-## SEO local: hospitales y zonas
+### Anuncio adaptable — títulos (máximo 30 caracteres)
+Ambulancia Privada CDMX
+Ambulancias en Edomex
+Llama a Medical Marc
+¿Necesitas una Ambulancia?
+Consulta Disponibilidad
+Traslados Médicos Privados
+Cotiza tu Ambulancia
+Atención Prehospitalaria
+Solicitudes Urgentes
+Llama Directamente
 
-El sitio incluye contenido para que una persona pueda solicitar una cotización desde o hacia zonas hospitalarias y médicas de CDMX, y desde o hacia municipios del Estado de México como Naucalpan, Tlalnepantla, Huixquilucan, Atizapán, Cuautitlán Izcalli y Ecatepec.
+### Descripciones (máximo 90 caracteres)
+Llama para consultar disponibilidad de ambulancias privadas en CDMX y Edomex.
+Consulta unidad, costo y tiempo estimado de llegada. Atención por teléfono.
+Coordina traslados hospitalarios y solicita cotización con Medical Marc.
+Ambulancia particular: consulta disponibilidad y condiciones antes de confirmar.
 
-**Antes de anunciar estas ubicaciones, confirma que Medical Marc puede atender realmente cada ruta.** El texto actual las presenta como referencias para cotizar y aclara que la atención está sujeta a revisión de ruta y disponibilidad. No crees páginas por cada hospital o municipio con contenido repetido; crea una página local solo si puedes aportar información específica, útil y verdadera para ese lugar.
+Recursos: enlaces a CDMX, Edomex, traslados hospitalarios y cobertura de eventos. No prometer minutos de llegada, disponibilidad 24/7 ni ser el número público de emergencias si no se acredita. Mantener aviso 911 para peligro vital.
 
-No se afirma que Medical Marc tenga convenios, bases, presencia permanente ni afiliación con hospitales. No publiques nombres de hospitales como socios sin autorización.
+## 3. Vincular medición del sitio
+El contenedor GTM-5JCLHSZ5 está instalado en las nueve páginas. No agregues una segunda etiqueta directa AW en el código. Desde Google Tag Manager vincula el destino Google Ads o configura las etiquetas de conversión con los IDs y etiquetas reales de tu cuenta. Crea activadores de evento personalizado para `call_click`, `whatsapp_click` y `quote_whatsapp_open`. Publica el contenedor y comprueba con Tag Assistant después de publicar el sitio y aceptar medición. Estos eventos son clics, no llamadas completadas ni ventas. Para llamadas reales desde anuncios configura la conversión correspondiente en Google Ads. No actives remarketing, conversiones mejoradas ni recopilación de datos de salud o formularios; revisa las etiquetas del contenedor y sus permisos de consentimiento. La carga es de modo básico: sin aceptación no se solicita gtm.js; no se incluye iframe noscript para no eludir el consentimiento. No se ha verificado el contenedor remoto ni se ha activado gasto.
 
-## Google Business Profile
-
-1. Reclama o crea el Perfil de Negocio de Google.
-2. Usa el nombre comercial real y el mismo teléfono que aparece en el sitio.
-3. Si Medical Marc opera como negocio de área de servicio y no recibe público en una dirección comercial, sigue las reglas de Google para ocultar la dirección residencial o privada y definir solo áreas realmente atendidas.
-4. Añade categorías que describan la actividad real; no elijas categorías solo por volumen de búsqueda.
-5. Completa horarios reales, teléfono, dominio, descripción y servicios.
-6. Sube fotografías reales y autorizadas de unidades, equipo, personal y servicios.
-7. Solicita reseñas auténticas a clientes reales, sin comprarlas ni ofrecer incentivos indebidos.
-8. Responde reseñas y preguntas con información veraz.
-
-## Google Search Console
-
-1. Verifica el dominio `ambulanciasmedicalmarc.lat`.
-2. Envía `https://ambulanciasmedicalmarc.lat/sitemap.xml`.
-3. Inspecciona las URLs principales y solicita indexación.
-4. Revisa páginas indexadas, consultas, impresiones, clics y CTR.
-5. Cada mes identifica consultas con impresiones y posición baja y mejora el contenido que realmente responde a esa búsqueda.
-
-## Google Ads: estructura recomendada
-
-### Campaña 1 — Ambulancias particulares CDMX
-- Grupo: ambulancia privada / ambulancia particular.
-- Página final: `ambulancias-particulares-cdmx.html`.
-- CTA: llamada y WhatsApp.
-- Ubicación: CDMX y solo zonas operativas confirmadas.
-
-### Campaña 2 — Traslados hospitalarios
-- Grupo: traslado hospital a domicilio / alta hospitalaria / traslado entre hospitales.
-- Página final: `traslados-hospitalarios.html`.
-- CTA: formulario de ruta y WhatsApp.
-
-### Campaña 3 — Estado de México
-- Grupo: ambulancia particular Edomex / Naucalpan / Tlalnepantla.
-- Página final: `ambulancias-estado-de-mexico.html`.
-- Ubicación: municipios que Medical Marc pueda atender realmente.
-
-### Campaña 4 — Traslados foráneos
-- Grupo: traslado en ambulancia desde CDMX a otro estado.
-- Página final: `traslados-foraneos-desde-cdmx.html`.
-- CTA: cotización de origen y destino.
-
-### Campaña 5 — Cobertura médica de eventos
-- Grupo: ambulancia para evento / cobertura prehospitalaria.
-- Página final: `cobertura-medica-eventos.html`.
-- CTA: cotización con fecha, sede, horario y aforo.
-
-### Segmentación y términos negativos
-- Usa la opción de ubicación basada en presencia física de las personas en las áreas objetivo cuando el servicio sea estrictamente local.
-- Ajusta horarios de anuncios a los horarios reales de atención telefónica.
-- Revisa términos de búsqueda semanalmente.
-- Evalúa como negativas, si no son relevantes para Medical Marc: empleo, vacantes, sueldo, curso gratis, ambulancia de juguete, maqueta, dibujo, sirena mp3, descargar.
-- No bloquees automáticamente términos como “urgencia”, “hospital”, “traslado” o “foráneo” sin revisar su intención comercial.
-
-## Medición
-
-En `assets/js/config.js` configura únicamente valores reales:
-
-```js
-googleAdsId: "AW-ID-REAL",
-googleAdsConversions: {
-  call: "AW-ID-REAL/ETIQUETA_LLAMADA",
-  whatsapp: "AW-ID-REAL/ETIQUETA_WHATSAPP",
-  quote: "AW-ID-REAL/ETIQUETA_COTIZACION"
-}
-```
-
-El tag se carga solo después de que el visitante acepta la medición. Las acciones que puede medir el sitio son clic de llamada, clic de WhatsApp y apertura de WhatsApp desde el formulario.
-
-Un clic no demuestra que la llamada fue contestada, que el mensaje fue enviado ni que se contrató un traslado. Para optimizar por cotizaciones calificadas, lleva un registro comercial/CRM y, cuando sea posible, importa conversiones offline con los consentimientos aplicables.
-
-## Rendimiento y experiencia móvil
-
-El diseño usa una sola versión responsive para escritorio y móvil, con contenido principal visible en HTML, imágenes WebP, tamaños reservados, botones grandes y barra inferior de contacto.
-
-Google recomienda que el contenido, metadatos, imágenes y datos estructurados estén disponibles también para el rastreo móvil. Revisa los Core Web Vitals en Search Console y PageSpeed Insights. Los objetivos recomendados por Google para una buena experiencia son:
-- LCP: menos de 2.5 segundos.
-- INP: menos de 200 milisegundos.
-- CLS: menos de 0.1.
-
-No es suficiente lograr una puntuación técnica: revisa el sitio en teléfonos Android e iPhone reales, con conexión móvil y teclado abierto.
-
-## Buenas prácticas y límites
-
-- No inventar tarifas, certificaciones, número de ambulancias, personal, tiempos de llegada, direcciones ni convenios.
-- No usar reseñas falsas ni datos estructurados de reseñas no verificadas.
-- No crear páginas de ciudades repetidas solo para posicionar.
-- No prometer atención 24/7 si no está confirmada operativamente.
-- Mantener actualizado el aviso de privacidad y el Perfil de Negocio.
-- El posicionamiento orgánico y la indexación dependen de Google; no se puede garantizar el primer lugar.
+## 4. SEO local
+- Search Console: añade propiedad de dominio, verifica con el TXT de DNS que Google proporcione y envía https://ambulanciasmedicalmarc.lat/sitemap.xml. Inspecciona la portada y la landing de urgencias y solicita indexación.
+- Google Business Profile: si el negocio cumple requisitos, verifica el perfil de área de servicio, usa el nombre real, teléfono oficial, horarios reales, zonas realmente atendidas y fotos autorizadas. Si no atiendes clientes en domicilio comercial, oculta la dirección en el perfil. No inventes sucursales ni reseñas.
+- La web contiene títulos, metadescripciones, canonical, enlaces internos, datos estructurados Organization/Service/WebPage, mapa del sitio y robots.txt. No se inventan direcciones ni valoraciones. No se añaden meta keywords porque Google no las usa para posicionamiento.
+- SEO orgánico no es instantáneo. Ads puede comenzar tras publicación, configuración, revisión y subasta; no se garantiza que aparezca primero ni que obtenga llamadas hoy.
 
 ## Fuentes oficiales
-
-- Google Search Central — Mobile-first indexing: https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
-- Google Search Central — Page experience: https://developers.google.com/search/docs/appearance/page-experience
-- Google Search Central — Core Web Vitals: https://developers.google.com/search/docs/appearance/core-web-vitals
-- Google Search Central — LocalBusiness structured data: https://developers.google.com/search/docs/appearance/structured-data/local-business
-- Google Search Central — SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
-- Google Business Profile — Guidelines: https://support.google.com/business/answer/3038177
+https://support.google.com/google-ads/answer/16619010
+https://support.google.com/google-ads/answer/2453991
+https://support.google.com/google-ads/answer/6100664
+https://developers.google.com/search/docs/fundamentals/get-started
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap

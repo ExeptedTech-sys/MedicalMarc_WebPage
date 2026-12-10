@@ -13,11 +13,5 @@ window.MEDICAL_MARC_CONFIG = {
     "Ciudad de México",
     "Estado de México",
     "Traslados foráneos con origen en CDMX"
-  ],
-  googleAdsId: "",
-  googleAdsConversions: {
-    call: "",
-    whatsapp: "",
-    quote: ""
-  }
+  ]
 };
