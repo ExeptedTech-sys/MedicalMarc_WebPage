@@ -96,7 +96,7 @@
       option.value.toLowerCase() === value.toLowerCase() ||
       option.textContent.trim().toLowerCase() === value.toLowerCase()
     );
-    if (match) serviceSelect.value = match.value;
+    if (match) { serviceSelect.value = match.value; serviceSelect.dispatchEvent(new Event("change", {bubbles:true})); }
   }
   $$("[data-prefill-service]").forEach(link => {
     link.addEventListener("click", () => prefillService(link.dataset.prefillService));
@@ -176,6 +176,28 @@
   const quoteForm = $("#quote-form");
   const formStatus = $("#form-status");
   const formError = $("#form-error");
+  const currency = new Intl.NumberFormat("es-MX", {style:"currency", currency:"MXN"});
+  function quoteEstimate(data) {
+    const rate = config.quoteRates?.[String(data.get("service") || "")];
+    const km = Number(data.get("distance"));
+    if (!rate || !Number.isFinite(rate.base) || !Number.isFinite(rate.perKm) || rate.base < 0 || rate.perKm < 0 || !(km > 0 && km <= 5000)) return null;
+    return Math.max(Number(rate.minimum || 0), rate.base + rate.perKm * km);
+  }
+  function updateQuote() {
+    if (!quoteForm) return;
+    const data = new FormData(quoteForm);
+    const result = quoteEstimate(data);
+    const price = $("#mm-estimate-price");
+    const summary = $("#mm-estimate-summary");
+    if (price) price.textContent = result === null ? "Por confirmar con el equipo" : currency.format(result) + " MXN (orientativo)";
+    if (summary) summary.textContent = [data.get("service") || "Selecciona un servicio", data.get("origin") && "Origen indicado", data.get("destination") && "Destino indicado", Number(data.get("distance")) > 0 && Number(data.get("distance")) <= 5000 && (data.get("distance") + " km aprox."), data.get("date")].filter(Boolean).join(" · ");
+    const progress = $(".form-progress i");
+    const count = [data.get("name"), data.get("phone"), data.get("service"), data.get("privacy")].filter(Boolean).length;
+    if (progress) progress.style.width = (count * 25) + "%";
+  }
+  quoteForm?.addEventListener("input", updateQuote);
+  quoteForm?.addEventListener("change", updateQuote);
+  updateQuote();
   function buildQuoteMessage(data) {
     const parts = [
       "SOLICITUD DE COTIZACIÓN · MEDICAL MARC",
@@ -191,8 +213,9 @@
       data.get("details") ? "Detalles logísticos: " + data.get("details") : "",
       "Solicito confirmar cotización, disponibilidad y características del servicio."
     ];
-    const campaign = [savedAttribution.utm_source, savedAttribution.utm_campaign, savedAttribution.gclid].filter(Boolean).join(" / ");
-    if (campaign) parts.push("Referencia de campaña: " + campaign);
+    if (data.get("distance")) parts.push("Distancia aproximada indicada: " + data.get("distance") + " km");
+    const estimate = quoteEstimate(data);
+    if (estimate !== null) parts.push("Estimación orientativa: " + currency.format(estimate) + " MXN; sujeta a confirmación.");
     return parts.filter(Boolean).join("\n");
   }
   quoteForm?.addEventListener("submit", event => {
@@ -235,7 +258,7 @@
     navigator.geolocation.getCurrentPosition(position => {
       const lat = position.coords.latitude.toFixed(5);
       const lon = position.coords.longitude.toFixed(5);
-      if (originInput) originInput.value = "Mi ubicación aproximada: https://maps.google.com/?q=" + lat + "," + lon;
+      if (originInput) { originInput.value = "Mi ubicación aproximada: https://maps.google.com/?q=" + lat + "," + lon; updateQuote(); }
       locationButton.disabled = false;
       locationButton.innerHTML = '<svg aria-hidden="true"><use href="#i-pin"/></svg> Usar mi ubicación';
       if (note) note.textContent = "Ubicación agregada al origen. Revísala antes de compartir tu solicitud.";
@@ -262,7 +285,7 @@
   });
   floatingMenu?.querySelectorAll("a,button").forEach(el => el.addEventListener("click", () => {
     if (el.matches("[data-whatsapp-open]")) closeFloatingMenu();
-    else closeFloatingMenu();
+    else { closeFloatingMenu(); closeMenu(); }
   }));
   document.addEventListener("click", event => {
     if (floatingMenu && !floatingMenu.hidden && !floatingMenu.contains(event.target) && !floatingButton?.contains(event.target)) closeFloatingMenu();
@@ -295,7 +318,7 @@
     document.body.classList.remove("modal-open");
     if (galleryPreviousFocus?.isConnected) galleryPreviousFocus.focus({preventScroll:true});
   }
-  $$("[data-gallery-open]").forEach(button => button.addEventListener("click", () => openGallery(button)));
+  $$("[data-gallery-open]").forEach(button => button.addEventListener("click", event => { if (!galleryModal || !galleryImage || !button.dataset.gallerySrc) return; event.preventDefault(); openGallery(button); }));
   galleryClose?.addEventListener("click", closeGallery);
   galleryModal?.addEventListener("click", event => {
     if (event.target === galleryModal) closeGallery();
@@ -431,7 +454,7 @@
     if (assistantModal && !assistantModal.hidden) closeAssistant();
     else if (galleryModal && !galleryModal.hidden) closeGallery();
     else if (waModal && !waModal.hidden) closeWhatsApp();
-    else closeFloatingMenu();
+    else { closeFloatingMenu(); closeMenu(); }
   });
 
   // Year, footer and optional PWA service worker.

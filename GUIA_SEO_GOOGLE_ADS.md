@@ -58,3 +58,10 @@ https://support.google.com/google-ads/answer/2453991
 https://support.google.com/google-ads/answer/6100664
 https://developers.google.com/search/docs/fundamentals/get-started
 https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+
+## Actualización Mobile Pro · 9 de diciembre de 2026
+- Conserva GTM-5JCLHSZ5, las conversiones `call_click`, `whatsapp_click` y `quote_whatsapp_open` y el consentimiento previo. El código no envía datos del formulario al contenedor. Comprueba que las etiquetas y activadores publicados no recopilen datos médicos, texto de formularios ni URL de WhatsApp con parámetros.
+- El cotizador prepara automáticamente el resumen y el mensaje a WhatsApp. Para activar importes orientativos, edita `assets/js/config.js`, propiedad `quoteRates`: cada servicio de traslado se identifica por su nombre exacto del selector; sus propiedades son `base`, `perKm` y `minimum`, numéricas, en MXN. El cálculo es el mayor entre mínimo y base + kilómetros × precio por kilómetro. Los km son indicados por el visitante; no existe un motor de rutas ni tarifas comerciales confirmadas. No activar importes ficticios. Para otros servicios se mantiene solicitud personalizada.
+- Publica los archivos en la misma raíz del repositorio, preservando CNAME y .nojekyll. No cambies las URLs ya usadas en anuncios. En Search Console solicita indexación de la portada y páginas de urgencias, CDMX y Edomex; vuelve a enviar sitemap.xml.
+- Completa el Perfil de Empresa de Google con teléfono consistente, categoría real, zonas de servicio, horarios reales, imágenes autorizadas y reseñas auténticas. No inventes domicilios, tiempos de respuesta, cobertura ni acreditaciones. La clasificación local depende de relevancia, distancia y notoriedad. https://support.google.com/business/answer/7091?hl=es
+- Verifica los enlaces de redes proporcionados, especialmente el enlace compartido de Facebook, en un dispositivo real. Verifica la información de fundadores, historia y permisos de imágenes antes de publicar.
