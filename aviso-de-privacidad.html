@@ -2,34 +2,38 @@
 
 <html lang="es-MX">
 <head>
-<!-- Google Tag Manager GTM-5JCLHSZ5 · medición con consentimiento -->
+<!-- Google Ads | medición de contacto con consentimiento -->
 <script>
 (function(w,d){
   w.dataLayer=w.dataLayer||[];
   w.gtag=w.gtag||function(){w.dataLayer.push(arguments);};
   w.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
-  w.medicalMarcLoadGTM=function(){
-    if(w.__medicalMarcGtmLoaded)return;
-    w.__medicalMarcGtmLoaded=true;
+  w.medicalMarcLoadAds=function(){
+    if(w.__medicalMarcAdsLoaded)return;
+    w.__medicalMarcAdsLoaded=true;
     w.gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'denied',analytics_storage:'denied'});
     w.gtag('set','allow_ad_personalization_signals',false);
+    w.gtag('set','allow_google_signals',false);
+    var page=new URL(w.location.origin+w.location.pathname);
+    var query=new URLSearchParams(w.location.search);
+    ['gclid','gbraid','wbraid','gclsrc'].forEach(function(k){var v=query.get(k);if(v)page.searchParams.set(k,v);});
+    w.gtag('set','page_location',page.href);
     w.gtag('js',new Date());
-    w.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+    w.gtag('config','AW-18626446942',{allow_ad_personalization_signals:false,allow_google_signals:false});
     var s=d.createElement('script');s.async=true;
-    s.src='https://www.googletagmanager.com/gtm.js?id=GTM-5JCLHSZ5';
+    s.src='https://www.googletagmanager.com/gtag/js?id=AW-18626446942';
     d.head.appendChild(s);
   };
-  try{if(localStorage.getItem('medical_marc_ads_consent')==='granted')w.medicalMarcLoadGTM();}catch(e){}
+  try{if(localStorage.getItem('medical_marc_ads_consent')==='granted')w.medicalMarcLoadAds();}catch(e){}
 })(window,document);
 </script>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/><meta content="#06172b" name="theme-color"/>
 <title>Aviso de privacidad | Medical Marc</title>
 <meta content="Aviso de privacidad del sitio web de Medical Marc y de las solicitudes de información y cotización." name="description"/>
-<meta content="index,follow" name="robots"/>
+<meta content="noindex,follow" name="robots"/>
 <link href="https://ambulanciasmedicalmarc.lat/aviso-de-privacidad.html" rel="canonical"/>
-<link href="assets/img/icon-192.png" rel="icon" type="image/png"/><link href="assets/css/site.css?v=20261209ultra3" rel="stylesheet"/>
-
-<script defer="" src="assets/js/config.js?v=20261209ultra3"></script><script defer="" src="assets/js/app.js?v=20261209ultra3"></script>
+<link href="icon-192.png" rel="icon" type="image/png"/><link href="site.css?v=20261217ads1" rel="stylesheet"/>
+<script defer="" src="config.js?v=20261217ads1"></script><script defer="" src="app.js?v=20261217ads1"></script>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -61,7 +65,7 @@
 </svg>
 <div class="topline"><div class="container topline-inner"><span><i class="live-dot"></i> Medical Marc · Información legal</span><span class="topline-right">Privacidad de tus datos</span><div aria-label="Redes sociales de Medical Marc" class="mm-social mm-social-top"><a aria-label="Medical Marc en Instagram (abre otra pestaña)" class="mm-social-link ig" href="https://www.instagram.com/medical_marc?bqrl=MWVnNXV2OTl3ZXJveA==" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01" stroke-width="3"></path></svg><span>Instagram</span></a><a aria-label="Medical Marc en TikTok (abre otra pestaña)" class="mm-social-link tt" href="https://tiktok.com/@medicalmarc" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3v12a4.5 4.5 0 1 1-4.5-4.5M14 3c0 4 3 6 7 6" stroke-width="2.7"></path></svg><span>TikTok</span></a><a aria-label="Medical Marc en Facebook (abre otra pestaña)" class="mm-social-link fb" href="https://www.facebook.com/share/19uuB31CJj/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8" fill="currentColor" stroke="none"></path></svg><span>Facebook</span></a><a aria-label="Medical Marc en Telegram (abre otra pestaña)" class="mm-social-link tg" href="https://t.me/MedicalMarc" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"></path></svg><span>Telegram</span></a></div></div></div>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="index.html"><img alt="Logotipo oficial de Medical Marc" class="brand-lockup" decoding="async" height="260" src="assets/img/logo-medical-marc.webp" width="940"/></a>
+<a class="brand" href="index.html"><img alt="Logotipo oficial de Medical Marc" class="brand-lockup" decoding="async" height="260" src="logo-medical-marc.webp" width="940"/></a>
 <a aria-label="Llamar a Medical Marc al 56 5218 7978" class="btn btn-call btn-small" data-call="" href="tel:+525652187978"><svg><use href="#i-phone"></use></svg> Llamar</a>
 </div></header>
 <main class="section" id="contenido"><div class="container legal-content">
@@ -72,15 +76,15 @@
 <p><strong>[RAZÓN SOCIAL O NOMBRE LEGAL DEL RESPONSABLE]</strong>, con domicilio en <strong>[DOMICILIO COMPLETO O DATOS DE CONTACTO PARA NOTIFICACIONES]</strong>, es responsable del tratamiento de los datos personales recabados mediante este sitio web.</p>
 <p>Para consultas sobre privacidad y ejercicio de derechos, puedes comunicarte al teléfono <strong>56 5218 7978</strong> o al correo <strong>[CORREO DE PRIVACIDAD]</strong>.</p>
 <h2>2. Datos que pueden recabarse</h2>
-<p>El formulario puede solicitar nombre de contacto, teléfono, tipo de servicio, ubicación de origen, destino, fecha, horario, necesidades generales de movilidad y detalles logísticos que el usuario decida compartir.</p>
-<p>La ubicación del dispositivo solo se consulta si el usuario pulsa expresamente el botón «Usar mi ubicación» y autoriza el permiso del navegador. El sitio coloca el enlace de ubicación en el campo de origen para que el usuario lo revise antes de compartirlo.</p>
+<p>El preparador de cotizaciones solicita tipo de servicio, zonas generales de origen y destino, fecha, horario y distancia opcional. No solicita nombre, teléfono, ubicación exacta ni información clínica.</p>
+<p>El mensaje se prepara en el navegador. No incluyas datos personales ni médicos; si el servicio requiere datos adicionales, solicita al equipo un canal apropiado.</p>
 <p>No incluyas diagnósticos, expedientes clínicos, resultados de estudios ni datos médicos sensibles en el formulario o en el asistente de orientación. Si se requiere información adicional para coordinar un servicio, el personal deberá indicar el canal apropiado.</p>
 <h2>3. Finalidades</h2>
 <p>Los datos se utilizan para atender solicitudes de información, preparar cotizaciones, revisar rutas y disponibilidad, coordinar el contacto y dar seguimiento a solicitudes de ambulancia particular, traslados hospitalarios, traslados foráneos y cobertura de eventos.</p>
 <h2>4. WhatsApp y proveedores externos</h2>
 <p>El sitio no transmite el formulario a una base de datos propia. Al completar la solicitud, el navegador prepara un mensaje y permite elegir uno de los números de WhatsApp de Medical Marc. El usuario debe revisar el mensaje y pulsar Enviar dentro de WhatsApp. La información compartida queda sujeta también a las políticas y condiciones del proveedor de ese servicio.</p>
 <h2>5. Medición y publicidad</h2><button class="btn btn-primary" id="consent-reset" type="button">Cambiar preferencias de medición</button>
-<p>Este sitio utiliza Google Tag Manager para habilitar la medición de Google Ads solamente con consentimiento. No se envían al contenedor datos de los formularios ni preguntas del asistente mediante los eventos personalizados del sitio. Puedes rechazar o retirar tu consentimiento. El responsable debe verificar las etiquetas del contenedor y actualizar este aviso según las herramientas efectivamente activadas.</p>
+<p>El sitio utiliza la etiqueta directa de Google Ads únicamente si aceptas la medición. Los eventos de contacto indican que se pulsó un enlace de llamada o WhatsApp; no contienen datos del formulario, números de pacientes ni preguntas del asistente. Google puede tratar identificadores publicitarios y datos técnicos para atribución. No se activa la personalización publicitaria. Puedes rechazar o retirar el consentimiento desde esta página.</p>
 <h2>6. Derechos ARCO y revocación</h2>
 <p>El titular puede solicitar acceso, rectificación, cancelación u oposición al tratamiento de sus datos, así como revocar el consentimiento cuando proceda. El responsable deberá completar el procedimiento, requisitos, plazos y canal de atención en <strong>[PROCEDIMIENTO Y CORREO DE PRIVACIDAD]</strong>.</p>
 <h2>7. Transferencias y conservación</h2>
@@ -92,6 +96,6 @@
 </div></main>
 <footer class="site-footer"><div class="container mm-footer-social"><div><b>Conecta con Medical Marc</b><p>Conoce nuestros servicios y novedades.</p></div><div aria-label="Redes sociales de Medical Marc" class="mm-social mm-social-footer"><a aria-label="Medical Marc en Instagram (abre otra pestaña)" class="mm-social-link ig" href="https://www.instagram.com/medical_marc?bqrl=MWVnNXV2OTl3ZXJveA==" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01" stroke-width="3"></path></svg><span>Instagram</span></a><a aria-label="Medical Marc en TikTok (abre otra pestaña)" class="mm-social-link tt" href="https://tiktok.com/@medicalmarc" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 3v12a4.5 4.5 0 1 1-4.5-4.5M14 3c0 4 3 6 7 6" stroke-width="2.7"></path></svg><span>TikTok</span></a><a aria-label="Medical Marc en Facebook (abre otra pestaña)" class="mm-social-link fb" href="https://www.facebook.com/share/19uuB31CJj/" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8" fill="currentColor" stroke="none"></path></svg><span>Facebook</span></a><a aria-label="Medical Marc en Telegram (abre otra pestaña)" class="mm-social-link tg" href="https://t.me/MedicalMarc" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"></path></svg><span>Telegram</span></a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Medical Marc.</span><a href="https://exeptedtech.xyz" rel="noopener noreferrer" target="_blank">Desarrollo web: ExeptedTech</a><span>Desarrollo web y marketing: <strong>Iñaki R.O</strong></span></div></footer>
 <div class="mobile-action-bar"><a aria-label="Llamar a Medical Marc al 56 5218 7978" class="mobile-call" data-call="" href="tel:+525652187978"><svg><use href="#i-phone"></use></svg><span>Llamar ahora</span></a><a class="mm-dock-quote" href="index.html#cotizar"><svg aria-hidden="true"><use href="#i-calendar"></use></svg><span>Cotizar</span></a></div>
-<a aria-label="Visitar ExeptedTech" class="dev-float" href="https://exeptedtech.xyz" rel="noopener noreferrer" target="_blank"><img alt="ExeptedTech" height="42" src="assets/img/exeptedtech-marca.webp" width="42"/><span>Desarrollo web <b>ExeptedTech</b></span></a>
-<div class="consent-banner" hidden="" id="consent-banner"><div><b>Privacidad y medición</b><p>Podemos usar Google Ads para medir solicitudes de contacto. La medición publicitaria solo se activa si aceptas.</p></div><div class="consent-actions"><button id="consent-reject" type="button">Rechazar</button><button id="consent-accept" type="button">Aceptar medición</button></div></div>
+<a aria-label="Visitar ExeptedTech" class="dev-float" href="https://exeptedtech.xyz" rel="noopener noreferrer" target="_blank"><img alt="ExeptedTech" height="42" src="exeptedtech-marca.webp" width="42"/><span>Desarrollo web <b>ExeptedTech</b></span></a>
+<div class="consent-banner" hidden="" id="consent-banner"><div><b>Privacidad y medición</b><p>Medición opcional de Google Ads. Puedes rechazarla y llamar o cotizar de todos modos. <a href="/aviso-de-privacidad.html">Privacidad</a></p></div><div class="consent-actions"><button id="consent-reject" type="button">Rechazar</button><button id="consent-accept" type="button">Aceptar medición</button></div></div>
 </body></html>
